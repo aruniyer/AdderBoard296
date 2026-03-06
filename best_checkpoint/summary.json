@@ -1,0 +1,24 @@
+{
+  "run_name": "cheb_seed_13",
+  "params": 296,
+  "best_val_exact": 0.9984,
+  "best_step": 150000,
+  "train_steps": 162000,
+  "elapsed_sec": 5182.320179700851,
+  "model_config": {
+    "n_layer": 1,
+    "d_model": 4,
+    "n_head": 1,
+    "d_ff": 8,
+    "dropout": 0.0,
+    "max_seq_len": 33,
+    "vocab_size": 14,
+    "pos_rank": 0,
+    "qkv_rank": 3,
+    "attn_out_rank": 3,
+    "ffn_rank": 3,
+    "use_rmsnorm": true,
+    "tie_qkv": "shareA_tieKV",
+    "cheb_K": 24
+  }
+}
